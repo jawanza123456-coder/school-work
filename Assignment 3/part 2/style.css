@@ -1,0 +1,136 @@
+
+/*
+Name: Jawanza Thompson
+File: style.css
+Date: 23 October 2026
+Description: Stylesheet for the community college homepage.
+*/
+
+/* General setup */
+
+@import url('https://fonts.googleapis.com/css2?family=Bevan&family=IBM+Plex+Serif:wght@400;700&display=swap');
+
+html {
+    font-size: 10px;
+}
+
+body {
+    min-width: 980px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-family: "IBM Plex Serif", serif;
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+header,
+footer {
+    border-top: 5px solid #aa6666;
+    border-bottom: 5px solid #aa6666;
+    margin: 2rem 0;
+}
+
+h1,
+h2 {
+    font-family: "Bevan", serif;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 0;
+    letter-spacing: 1px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 5fr 2fr 2fr;
+    gap: 40px;
+}
+
+section h2 + p,
+article h2 + p {
+    text-indent: 2rem;
+}
+
+p,
+li {
+    letter-spacing: 0.5px;
+}
+
+a {
+    color: #aa6666;
+}
+
+a:visited {
+    color: #773333;
+}
+
+a:focus,
+a:hover {
+    text-decoration: none;
+}
+
+a:focus {
+    outline: 2px solid #773333;
+    outline-offset: 2px;
+}
+
+a[href*="http"]::after {
+    content: " ↗";
+    font-size: 0.85em;
+}
+
+ul {
+    list-style-type: square;
+    margin: 1rem 0;
+}
+
+ol {
+    list-style-type: lower-roman;
+    margin: 1rem 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    flex: 1;
+}
+
+nav a {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: "Bevan", serif;
+    font-size: 1.6rem;
+    line-height: 3.5;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #773333;
+    border: 1px solid #aa6666;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #f3e8e8;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+}
