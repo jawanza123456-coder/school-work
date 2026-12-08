@@ -75,3 +75,7 @@ function generateStory() {
     // Make the story visible
     story.style.display = "block";
 }
+
+// Generate a new story when the button is clicked
+
+generateBtn.addEventListener("click", generateStory);
