@@ -37,5 +37,85 @@ This is the Feedback Form page for Web Development - Fundamentals (INFT1206).
         alt=""
     >
 
+    <!-- Feedback form -->
+    <form>
+
+        <!-- Facilities section -->
+        <div class="form-section">
+            <h2>Facilities</h2>
+
+            <fieldset>
+                <legend>Was the porridge</legend>
+
+                <input type="radio" id="too-hot" name="porridge" value="too-hot">
+                <label for="too-hot">Too hot?</label>
+
+                <input type="radio" id="too-cold" name="porridge" value="too-cold">
+                <label for="too-cold">Too cold?</label>
+
+                <input type="radio" id="porridge-right" name="porridge" value="just-right" checked>
+                <label for="porridge-right">Just right?</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Were the beds</legend>
+
+                <input type="radio" id="too-hard" name="beds" value="too-hard">
+                <label for="too-hard">Too hard?</label>
+
+                <input type="radio" id="too-soft" name="beds" value="too-soft">
+                <label for="too-soft">Too soft?</label>
+
+                <input type="radio" id="beds-right" name="beds" value="just-right" checked>
+                <label for="beds-right">Just right?</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Describe the chairs (select all you agree with)</legend>
+
+                <input type="checkbox" id="comfy" name="chairs" value="comfy">
+                <label for="comfy">Comfy</label>
+
+                <input type="checkbox" id="luxurious" name="chairs" value="luxurious">
+                <label for="luxurious">Luxurious</label>
+
+                <input type="checkbox" id="hi-tech" name="chairs" value="hi-tech">
+                <label for="hi-tech">Hi-tech</label>
+
+                <input type="checkbox" id="pretty" name="chairs" value="pretty">
+                <label for="pretty">Pretty</label>
+
+                <input type="checkbox" id="majestic" name="chairs" value="majestic">
+                <label for="majestic">Majestic</label>
+            </fieldset>
+        </div>
+
+        <!-- About your hosts section -->
+        <div class="form-section">
+            <h2>About your hosts</h2>
+
+            <div class="separator">
+                <label for="favorite-bear">Who's your favorite bear?</label>
+
+                <select id="favorite-bear" name="favorite-bear">
+                    <option value="papa">Papa bear</option>
+                    <option value="mama">Mama bear</option>
+                    <option value="junior">Junior</option>
+                    <option value="dozer">Dozer</option>
+                </select>
+            </div>
+
+            <div class="separator">
+                <label for="greeting">Which greeting did you prefer?</label>
+
+                <select id="greeting" name="greeting">
+                    <option value="wave">Wave</option>
+                    <option value="friendly-greeting">Friendly greeting</option>
+                    <option value="growl">Growl</option>
+                    <option value="claw-marks">Claw marks in the door</option>
+                </select>
+            </div>
+        </div>
+
 </body>
 </html>
