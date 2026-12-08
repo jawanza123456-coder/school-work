@@ -83,3 +83,37 @@ class Ball extends Shape {
   }
 }
 
+// Store the balls in an array
+
+const balls = [];
+
+// Connect JavaScript to the ball counter in HTML
+
+const countPara = document.querySelector("p");
+
+// Keep track of the number of balls
+
+let count = 0;
+
+// Create 25 bouncing balls
+
+while (balls.length < 25) {
+  const size = random(10, 20);
+
+  const ball = new Ball(
+    // Keep each ball away from the edge of the canvas
+    random(0 + size, width - size),
+    random(0 + size, height - size),
+    random(-7, 7),
+    random(-7, 7),
+    size,
+    randomRGB()
+  );
+
+  balls.push(ball);
+
+  // Update the ball count
+  count++;
+  countPara.textContent = `Ball count: ${count}`;
+}
+
