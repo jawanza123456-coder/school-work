@@ -31,3 +31,27 @@ body {
     object-fit: cover;
     display: block;
 }
+
+/* Overlay placed over the main image */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 640px;
+    height: 480px;
+    background-color: black;
+    opacity: 0;
+}
+
+/* Darken and lighten button */
+button {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+}
