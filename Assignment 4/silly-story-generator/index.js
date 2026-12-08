@@ -47,3 +47,31 @@ function returnRandomStoryString() {
 
     return newStory;
 }
+
+// Generate and display the story
+
+function generateStory() {
+
+    let newStory = returnRandomStoryString();
+
+    // Replace Bob with the custom name if one was entered
+    if (customName.value !== "") {
+        newStory = newStory.replaceAll("Bob", customName.value);
+    }
+
+    // Convert measurements when the UK option is selected
+    if (document.getElementById("uk").checked) {
+
+        const weight = Math.round(300 / 14) + " stone";
+        const temperature = Math.round((94 - 32) * 5 / 9) + " centigrade";
+
+        newStory = newStory.replace("300 pounds", weight);
+        newStory = newStory.replace("94 Fahrenheit", temperature);
+    }
+
+    // Display the generated story
+    story.textContent = newStory;
+
+    // Make the story visible
+    story.style.display = "block";
+}
