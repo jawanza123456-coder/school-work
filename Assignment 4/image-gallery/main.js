@@ -81,3 +81,24 @@ for (const thumbnail of thumbnails) {
     });
 }
 
+
+// Toggle the dark overlay when the button is clicked
+
+btn.addEventListener("click", function () {
+
+    const currentOpacity = overlay.style.opacity;
+
+    if (currentOpacity === "0.5") {
+
+        // Remove the dark overlay
+        overlay.style.opacity = "0";
+        btn.textContent = "Darken";
+
+    } else {
+
+        // Apply the dark overlay
+        overlay.style.opacity = "0.5";
+        btn.textContent = "Lighten";
+    }
+});
+
