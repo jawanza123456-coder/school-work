@@ -13,6 +13,32 @@ This is the Silly Story Generator webpage for Web Development - Fundamentals (IN
     <title>Silly Story Generator</title>
 </head>
 <body>
+     <!-- Main heading -->
+    <h1>Silly Story Generator</h1>
+
+    <!-- Instructions -->
+    <p>Enter a name and choose a measurement system to generate a silly story.</p>
+
+    <!-- Custom name input -->
+    <label for="custom-name">Enter a custom name:</label>
+    <input type="text" id="custom-name" placeholder="Enter a name">
+
+    <!-- Measurement system choices -->
+    <fieldset>
+        <legend>Choose a measurement system:</legend>
+
+        <input type="radio" id="us" name="measurement" value="us" checked>
+        <label for="us">US</label>
+
+        <input type="radio" id="uk" name="measurement" value="uk">
+        <label for="uk">UK</label>
+    </fieldset>
+
+    <!-- Generate story button -->
+    <button class="generate">Generate Random Story</button>
+
+    <!-- Generated story appears here -->
+    <p class="story"></p>
 
 </body>
 </html>
