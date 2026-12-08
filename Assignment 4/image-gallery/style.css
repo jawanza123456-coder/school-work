@@ -55,3 +55,25 @@ button {
     font-size: 16px;
     cursor: pointer;
 }
+
+/* Thumbnail image container */
+.thumb-bar {
+    display: flex;
+    width: 640px;
+}
+
+/* Individual thumbnail images */
+.thumb-bar img {
+    width: 20%;
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    box-sizing: border-box;
+}
+
+/* Highlight a thumbnail when focused */
+.thumb-bar img:focus {
+    outline: 3px solid #333333;
+    outline-offset: -3px;
+}
