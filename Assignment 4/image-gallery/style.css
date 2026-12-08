@@ -1,0 +1,17 @@
+/*
+Name: Jawanza Thompson
+File: style.css
+Date: 7 December 2026
+This is the stylesheet for the Image Gallery assignment (INFT1206).
+*/
+
+/* General page styling */
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eeeeee;
+}
+
+body {
+    width: 640px;
+    margin: 0 auto;
+}
