@@ -30,3 +30,23 @@ const images = [
     }
 ];
 
+// Create thumbnail images from the image array
+
+for (const image of images) {
+
+    // Create a new image element
+    const newImage = document.createElement("img");
+
+    // Set the thumbnail image source
+    newImage.setAttribute("src", "images/" + image.filename);
+
+    // Set the alternative text
+    newImage.setAttribute("alt", image.alt);
+
+    // Allow keyboard navigation
+    newImage.setAttribute("tabindex", "0");
+
+    // Add the thumbnail to the thumbnail container
+    thumbBar.appendChild(newImage);
+}
+
