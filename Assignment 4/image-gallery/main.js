@@ -50,3 +50,34 @@ for (const image of images) {
     thumbBar.appendChild(newImage);
 }
 
+// Change the main image when a thumbnail is selected
+
+function updateDisplayedImage(image) {
+
+    // Change the main image source
+    displayedImage.setAttribute("src", image.getAttribute("src"));
+
+    // Change the main image alternative text
+    displayedImage.setAttribute("alt", image.getAttribute("alt"));
+}
+
+// Add click and keyboard events to each thumbnail
+
+const thumbnails = thumbBar.querySelectorAll("img");
+
+for (const thumbnail of thumbnails) {
+
+    // Change the main image when clicked
+    thumbnail.addEventListener("click", function () {
+        updateDisplayedImage(thumbnail);
+    });
+
+    // Allow the Enter key to select a thumbnail
+    thumbnail.addEventListener("keydown", function (event) {
+
+        if (event.key === "Enter") {
+            updateDisplayedImage(thumbnail);
+        }
+    });
+}
+
