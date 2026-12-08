@@ -199,3 +199,39 @@ class EvilCircle extends Shape {
     }
   }
 }
+
+// Create the EvilCircle object
+
+const evilCircle = new EvilCircle(
+  random(0, width),
+  random(0, height)
+);
+
+// Main animation loop
+
+function loop() {
+  ctx.fillStyle = "rgba(0, 0, 0, 0.25)";
+  ctx.fillRect(0, 0, width, height);
+
+  // Update and draw each existing ball
+
+  for (const ball of balls) {
+    if (ball.exists) {
+      ball.draw();
+      ball.update();
+      ball.collisionDetect();
+    }
+  }
+
+  // Update and draw the EvilCircle
+
+  evilCircle.draw();
+  evilCircle.checkBounds();
+  evilCircle.collisionDetect();
+
+  requestAnimationFrame(loop);
+}
+
+// Start the animation
+
+loop();
