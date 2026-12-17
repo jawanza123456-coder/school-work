@@ -38,8 +38,7 @@ p, input, li, table, label {
 h1 {
   font-size: 4rem;
   text-align: center;
-  color: white;
-  text-shadow: 2px 2px 10px black;
+  color: #1a1a1a;
 }
 
 h2 {
@@ -59,7 +58,7 @@ p, li, table {
 /* || header layout */
 
 nav, article, footer, .secondary {
-  background-color: green;
+  background-color: #fff;
 }
 
 article, footer, .secondary {
@@ -72,7 +71,7 @@ article {
 
 nav {
   height: 50px;
-  background-color: ff80ff;
+  background-color: #fff;
   display: flex;
   padding: 1% 0;
   margin-bottom: 10px;
@@ -255,3 +254,25 @@ audio {
 .comment-container li p:nth-child(2) {
   flex: 5;
 }
+
+/* Accessibility additions */
+
+a { color: #0b4f9c; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focusvisible {
+outline: 3px solid #b35c00;
+outline-offset: 2px;
+}
+
+.visually-hidden {
+position: absolute;
+width: 1px;
+height: 1px;
+overflow: hidden;
+clip-path: inset(50%);
+white-space: nowrap;
+}
+
+.show-hide { display: block; font-family: inherit; }
+
+caption, summary { font-size: 1.6rem; font-family: 'Open Sans Condensed', sansserif; }
