@@ -18,8 +18,8 @@ html {
 }
 
 body {
-  width: 80%;
-  min-width: 1024px;
+  width: 90%;
+  max-width: 1200px;
   margin: 0 auto;
 }
 
@@ -276,3 +276,27 @@ white-space: nowrap;
 .show-hide { display: block; font-family: inherit; }
 
 caption, summary { font-size: 1.6rem; font-family: 'Open Sans Condensed', sansserif; }
+
+img { max-width: 100%; height: auto; }
+
+audio { max-width: 100%; }
+
+@media (max-width: 800px) {
+  nav, main { flex-direction: column; }
+  nav { height: auto; }
+  nav ul { flex-wrap: wrap; }
+  article { margin-right: 0; }
+  table { display: block; overflow-x: auto; }
+}
+
+@media (max-width: 800px) {
+  nav .search { padding: 0 1em 1em; }
+  .search input, .comment-form input { min-width: 0; }
+  .comment-form .flex-pair { flex-direction: column; padding: 0 0 1rem; }
+  .comment-form label { text-align: left; }
+  .comment-form input { margin-left: 0; }
+  .comment-container { padding: 0; }
+  .comment-container li { flex-direction: column; }
+  body { width: 94%; }
+  h1 { font-size: 3rem; }
+}
