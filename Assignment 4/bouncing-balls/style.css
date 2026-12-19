@@ -1,3 +1,18 @@
+/*
+Name: Jawanza Thompson
+File: style.css
+Date: 5 December 2026
+This is the stylesheet for the Adding Features to Bouncing Balls Demo (INFT1206).
+*/
+
+p {
+  position: absolute;
+  margin: 0;
+  top: 35px;
+  right: 5px;
+  color: #aaa;
+}
+
 html, body {
   margin: 0;
 }
